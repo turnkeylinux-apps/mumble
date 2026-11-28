@@ -35,7 +35,8 @@ def main():
         d = Dialog('TurnKey Linux - First boot configuration')
         password = d.get_password(
             "Mumble Server SuperUser Password",
-            "Enter SuperUser Password.")
+            "Set the SuperUser password for server administration in a "
+            "Mumble client.")
 
     subprocess.run(['service', 'mumble-server', 'stop'], check=True)
     subprocess.run(

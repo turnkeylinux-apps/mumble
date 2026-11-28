@@ -36,8 +36,9 @@ def main():
     if not password:
         d = Dialog('TurnKey Linux - First boot configuration')
         password = d.get_password(
-            "Mumble Ice Secret Write For ICE Administration",
-            "Enter icesecretwrite.")
+            "Mumble administration API secret",
+            "Set a secret for automated server administration through the "
+            "Mumble Ice API. Keep it if you plan to use an Ice client.")
 
     config = Path('/etc/mumble/mumble-server.ini')
     content = config.read_text()

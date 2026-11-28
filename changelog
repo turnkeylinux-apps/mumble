@@ -1,3 +1,9 @@
+turnkey-mumble-19.1 (1) turnkey; urgency=medium
+
+  * Explain the Ice API secret and SuperUser password during server setup.
+
+ -- Liraz Siri <liraz@liraz.org>  Sat, 28 Nov 2026 15:55:00 +0000
+
 turnkey-mumble-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
